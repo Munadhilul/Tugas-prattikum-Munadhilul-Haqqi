@@ -1,0 +1,154 @@
+/* Reset dasar biar layout nggak berantakan di browser beda-beda */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5; /* Warna background soft biar kartu putihnya kelihatan */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigasi atas - ngikutin style di modul */
+nav {
+    background-color: #502c2c;
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo span {
+    color: #db3434; /* Aksen biru biar cakep */
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Header Profil / Hero Section */
+.hero {
+    background-color: white;
+    margin: 20px 5%;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.hero h1 span {
+    color: #db3434;
+}
+
+/* Layout utama pake Flexbox biar responsif */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 0 5% 40px 5%;
+}
+
+/* Kotak Form dan Inbox */
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    flex: 1;
+}
+
+h3 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f2f5;
+    padding-bottom: 10px;
+}
+
+/* Styling Input & Form */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #db3442; /* Highlight pas lagi ngetik */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #db3434;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #b92929;
+}
+
+/* Tantangan 3: Styling Kartu Pesan di Inbox */
+.msg-item {
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border-left: 5px solid #ccc;
+}
+
+/* Warna khusus kalau subjeknya Tawaran Proyek */
+.bg-proyek {
+    background-color: #e8f5e9; /* Hijau muda */
+    border-left-color: #2e7d32;
+}
+
+/* Warna khusus kalau subjeknya Tanya-Jawab */
+.bg-tanya {
+    background-color: #e3f2fd; /* Biru muda */
+    border-left-color: #c01515;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #7f8c8d;
+    font-size: 0.8rem;
+}
+
+/* Biar tampilan gak hancur di HP */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}

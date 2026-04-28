@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya - Unit 04</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Porto<span>Folio</span></div>
+        <ul>
+            <li><a href="#">Tentang</a></li>
+            <li><a href="#">Hubungi Saya</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Halo, Saya <span id="nama-display">Mahasiswa TI</span></h1>
+        <p>Junior Web Developer & Designer. Berfokus pada pembangunan solusi digital yang inovatif.</p>
+    </header>
+
+    <main class="container">
+        <section class="contact-form">
+            <h3>Kirim Pesan</h3>
+            
+            <div class="form-group">
+                <label for="update-nama">Update Nama Pemilik:</label>
+                <input type="text" id="update-nama" placeholder="Ketik nama baru di sini...">
+            </div>
+
+            <form id="form-kontak">
+                <div class="form-group">
+                    <label for="pengirim">Nama Pengirim:</label>
+                    <input type="text" id="pengirim" placeholder="Nama Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subjek">Subjek Pesan:</label>
+                    <select id="subjek" required>
+                        <option value="">-- Pilih Perihal --</option>
+                        <option value="Tawaran Proyek">Tawaran Proyek</option>
+                        <option value="Tanya-Jawab">Tanya-Jawab</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan Anda:</label>
+                    <textarea id="pesan" rows="5" placeholder="Tuliskan pesan..."></textarea>
+                    <small id="error-pesan" style="color: red; display: none;">Pesan minimal harus 10 karakter ya!</small>
+                </div>
+
+                <button type="submit" id="btn-kirim">Kirim Sekarang</button>
+            </form>
+        </section>
+
+        <section class="inbox">
+            <h3>Pesan Terkirim (Inbox)</h3>
+            <div id="daftar-pesan">
+                <p class="empty-msg">Belum ada pesan yang masuk.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Digital Portfolio - Creative Tech</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
